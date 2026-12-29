@@ -1,0 +1,133 @@
+{
+  "cursos": [
+    {
+      "aulas": [
+        {
+          "link": "https://youtu.be/JafTVa_UlvA",
+          "titulo": "Introdução"
+        },
+        {
+          "link": "https://youtu.be/lho9xgt8uLA",
+          "titulo": "Aula 1 - Criando o Cenário"
+        },
+        {
+          "link": "https://youtu.be/4UYfgIROL7I",
+          "titulo": "Aula 2 - Personagem e interface"
+        },
+        {
+          "link": "https://youtu.be/KaDJb79cTAQ",
+          "titulo": "Aula 3 - Criando os eventos do personagem"
+        },
+        {
+          "link": "https://youtu.be/fsqVyATma98",
+          "titulo": "Aula 4 - Botões e Movimentação do Personagem"
+        },
+        {
+          "link": "https://youtu.be/Zec7xGpazxw",
+          "titulo": "Aula 5 - Criando os Inimigos"
+        },
+        {
+          "link": "https://youtu.be/s-kFCuNuW5s",
+          "titulo": "Aula 6 - Botão de Tiro e Efeito de Dano"
+        },
+        {
+          "link": "https://youtu.be/zF_DH4MjImk",
+          "titulo": "Aula 6 - Parte 2"
+        },
+        {
+          "link": "https://youtu.be/ySgN4wSXQhA",
+          "titulo": "Aula 7 - Plataforma Transversal e Móvel"
+        },
+        {
+          "link": "https://youtu.be/NQOapFSIIzk",
+          "titulo": "Aula 8 - Sistema de Câmera e Layer"
+        },
+        {
+          "link": "https://youtu.be/-2-thAvYbqg",
+          "titulo": "Aula 9 - Dano do personagem e Reinício"
+        },
+        {
+          "link": "https://youtu.be/YcQqeEd1UbU",
+          "titulo": "Aula 9 - Parte 2"
+        },
+        {
+          "link": "https://youtu.be/d_31c1gUo7c",
+          "titulo": "Aula 10 - Sistema de Vida do Personagem"
+        }
+      ],
+      "selo": "🕹️ Curso 1",
+      "titulo": "Criando meu Primeiro Jogo"
+    },
+    {
+      "aulas": [],
+      "selo": "🚀 Curso 2",
+      "titulo": "Criando um jogo de Nave"
+    },
+    {
+      "aulas": [],
+      "selo": "🏪 Curso 3",
+      "titulo": "Publicando na Play Store"
+    },
+    {
+      "aulas": [],
+      "selo": "🪙 Curso 4",
+      "titulo": "Monetizar seu Jogo"
+    }
+  ],
+  "sprites": [
+    {
+      "categoria": "Personagens",
+      "descricao": "Personagem ninja com animações",
+      "link": "https://www.gameart2d.com/ninja-adventure---free-sprites.html",
+      "nome": "🥷 Ninja Adventure"
+    },
+    {
+      "categoria": "Personagens",
+      "descricao": "Robô com animações",
+      "link": "https://www.gameart2d.com/the-robot---free-sprites.html",
+      "nome": "🤖 The Robot"
+    },
+    {
+      "categoria": "Personagens",
+      "descricao": "Personagem corredor com animações",
+      "link": "https://www.gameart2d.com/temple-run---free-sprites.html",
+      "nome": "🏃 Temple Run"
+    },
+    {
+      "categoria": "Cenários",
+      "descricao": "Tileset de ficção científica",
+      "link": "https://www.gameart2d.com/free-sci-fi-platformer-tileset.html",
+      "nome": "🚀 Sci-Fi Platformer"
+    },
+    {
+      "categoria": "Cenários",
+      "descricao": "Tileset de cemitério",
+      "link": "https://www.gameart2d.com/free-graveyard-platformer-tileset.html",
+      "nome": "🪦 Graveyard Platformer"
+    },
+    {
+      "categoria": "Cenários",
+      "descricao": "Tileset de zona de exclusão",
+      "link": "https://craftpix.net/freebies/free-exclusion-zone-vector-tileset/",
+      "nome": "☢️ Exclusion Zone"
+    },
+    {
+      "categoria": "Objetos",
+      "descricao": "Botões, objetos, tiles e armadilhas em pixel art",
+      "link": "https://craftpix.net/freebies/free-simple-platformer-game-kit-pixel-art/",
+      "nome": "🧩 Simple Platformer Game Kit"
+    },
+    {
+      "categoria": "Objetos",
+      "descricao": "Gatos defensores, zumbis e efeitos",
+      "link": "https://craftpix.net/freebies/free-cartoon-cat-defense-game-asset-kit/",
+      "nome": "🐱 Cartoon Cat Defense"
+    },
+    {
+      "categoria": "Backgrounds",
+      "descricao": "4 fundos em camadas para parallax",
+      "link": "https://craftpix.net/freebies/free-horizontal-2d-game-backgrounds/",
+      "nome": "🌄 Horizontal 2D Backgrounds"
+    }
+  ]
+}
