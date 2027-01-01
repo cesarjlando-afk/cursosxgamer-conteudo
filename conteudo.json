@@ -82,26 +82,158 @@
       "aulas": [],
       "modulos": [
         {
+          "slides": [
+            {
+              "texto": "Antes de abrir o Play Console, instale a versão mais recente do jogo no seu celular e jogue do zero, como se nunca tivesse visto ele.\n\nConfira: o jogo abre sem fechar sozinho? A primeira tela deixa claro o que fazer? Se você travar em alguma tela, o jogador também trava — anote e corrija antes de publicar.",
+              "titulo": "Passo 1 — Jogue como jogador novo"
+            },
+            {
+              "texto": "Faça o caminho inteiro que o jogador vai fazer: abrir, jogar uma partida, perder, ganhar, voltar ao menu e fechar e abrir de novo.\n\nSe o jogo tem login, crie uma conta de teste, saia e entre de novo. Confira se o progresso continua salvo. Erro comum: testar só a tela inicial e descobrir o problema depois de publicado.",
+              "titulo": "Passo 2 — Teste o caminho completo"
+            },
+            {
+              "texto": "Defina o nome final do jogo: é ele que aparece na loja e embaixo do ícone no celular do jogador. Nome curto, fácil de falar e de procurar.\n\nPrepare o ícone em imagem quadrada e nítida, sem texto pequeno. Confira o ícone em tamanho bem pequeno: se não dá para reconhecer, simplifique o desenho.",
+              "titulo": "Passo 3 — Nome e ícone definidos"
+            },
+            {
+              "texto": "Jogue e tire capturas de tela dos momentos mais bonitos e divertidos do jogo: ação acontecendo, não menu parado.\n\nGuarde pelo menos 4 capturas boas. Você vai usar na ficha da loja no Módulo 4. Erro comum: captura com notificação, bateria ou barra do celular aparecendo — recorte ou tire de novo.",
+              "titulo": "Passo 4 — Tire as capturas de tela"
+            },
+            {
+              "texto": "Antes de seguir, confira a lista:\n• Jogo abre e roda bem no seu aparelho\n• Login e progresso funcionando\n• Nome e ícone prontos\n• Capturas de tela guardadas\n\nTudo certo? Então o próximo passo é a conta de desenvolvedor.",
+              "titulo": "Passo 5 — Última conferência"
+            }
+          ],
           "texto": "Publicar na Play Store não começa no Play Console. Começa com o jogo pronto e testado no seu celular.\n\nAntes de pensar na loja, confira:\n• O jogo abre sem fechar sozinho e roda bem no seu aparelho\n• Nome do jogo definido — é o nome que aparece na loja e no celular do jogador\n• Ícone pronto e bonito, porque é a primeira coisa que o jogador vê\n• Se o jogo tem login, ele funciona do começo ao fim\n\nDica de quem já passou por isso: teste o jogo como se fosse um jogador novo, sem saber nada dele. Se você travar em alguma tela, o jogador também trava.",
           "titulo": "1. Antes de publicar: o jogo pronto"
         },
         {
+          "slides": [
+            {
+              "texto": "No navegador, entre em play.google.com/console com a conta Google que vai ser a dona dos seus jogos.\n\nUse uma conta que você controla e vai manter por anos. Erro comum: cadastrar na conta de outra pessoa e depois não conseguir recuperar o acesso aos próprios jogos.",
+              "titulo": "Passo 1 — Entre no Play Console"
+            },
+            {
+              "texto": "O Play Console cobra uma taxa única de cadastro de desenvolvedor, paga uma vez só, com cartão.\n\nConfira o valor na tela antes de confirmar e guarde o comprovante. Sem pagar essa taxa, não dá para publicar nenhum jogo.",
+              "titulo": "Passo 2 — Pague a taxa de cadastro"
+            },
+            {
+              "texto": "A Google pede a confirmação de identidade com documento oficial. Siga as telas, envie a foto do documento legível e aguarde a aprovação.\n\nConfira se nome e dados digitados são iguais aos do documento. Dado diferente é o motivo mais comum de a verificação travar.",
+              "titulo": "Passo 3 — Confirme sua identidade"
+            },
+            {
+              "texto": "O Console pergunta se você é pessoa física ou comerciante (trader). Quem vende itens ou monetiza com anúncios normalmente se declara comerciante.\n\nLeia cada opção com calma e escolha a que combina com o seu caso. Essa declaração aparece para os jogadores na loja.",
+              "titulo": "Passo 4 — Declare seu tipo de conta"
+            },
+            {
+              "texto": "Se o jogo vai ter anúncios ou compras, cadastre a conta bancária onde você vai receber, nos dados de pagamento do Console.\n\nAtive a verificação em duas etapas na conta Google e nunca compartilhe sua senha. Essa conta guarda todos os seus jogos: perder ela é perder tudo.",
+              "titulo": "Passo 5 — Dados de pagamento e segurança"
+            }
+          ],
           "texto": "Para publicar, você precisa de uma conta de desenvolvedor no Google Play Console. É uma taxa única de cadastro, paga uma vez só.\n\nNa conta, você vai:\n• Confirmar sua identidade com documento\n• Declarar se você é pessoa física ou comerciante (trader) — quem vende ou monetiza com anúncios normalmente se declara comerciante\n• Cadastrar a conta bancária onde vai receber, se o jogo tiver anúncios ou compras\n\nGuarde bem o acesso dessa conta: é ela que guarda todos os seus jogos. Nunca compartilhe sua senha com ninguém.",
           "titulo": "2. A conta de desenvolvedor"
         },
         {
+          "slides": [
+            {
+              "texto": "A Play Store não recebe o APK comum que você instala no celular. Ela recebe um arquivo chamado AAB, o pacote oficial de publicação.\n\nÉ desse arquivo que a Google gera a versão certa para cada aparelho. Então o objetivo deste módulo é gerar o AAB assinado do seu jogo.",
+              "titulo": "Passo 1 — Entenda o que é o AAB"
+            },
+            {
+              "texto": "No projeto, abra o arquivo de configuração do app (build.gradle) e confira dois números:\n• versionCode: número inteiro da versão\n• versionName: nome da versão, tipo 1.0\n\nCada envio novo para a loja precisa de um versionCode maior que o anterior. Erro comum: enviar de novo com o mesmo número e o Console recusar.",
+              "titulo": "Passo 2 — Confira a versão do jogo"
+            },
+            {
+              "texto": "A chave de assinatura é a identidade do seu jogo: é ela que prova que a atualização é sua. Gere a chave oficial uma única vez e faça backup dela em lugar seguro, fora do celular também.\n\nGuarde a senha só na sua cabeça ou em local seguro. Nunca envie a chave nem a senha para ninguém, nem por print.",
+              "titulo": "Passo 3 — Sua chave de assinatura"
+            },
+            {
+              "texto": "No seu ambiente de desenvolvimento, escolha a variante release, com a assinatura oficial aplicada, e gere o pacote de publicação (bundle/AAB).\n\nConfira: a geração terminou sem erro? O arquivo gerado é o .aab? Se sair com \"unsigned\" no nome, a assinatura não foi aplicada — pare e corrija antes de enviar.",
+              "titulo": "Passo 4 — Gere a versão release assinada"
+            },
+            {
+              "texto": "Antes de enviar, instale a versão release no seu celular e jogue um pouco: ela pode se comportar diferente da versão de teste, por exemplo nos anúncios e na velocidade.\n\nConfira abertura, login, partida e anúncios. Só envie para a loja o arquivo que você mesmo testou.",
+              "titulo": "Passo 5 — Instale e teste a versão final"
+            }
+          ],
           "texto": "A Play Store não recebe o APK comum. Ela recebe um arquivo chamado AAB, que é o pacote oficial de publicação.\n\nO caminho é:\n• No seu projeto, confira a versão do jogo (versionCode e versionName) — cada envio novo precisa de um número de versão maior\n• Gere a versão release assinada com a sua chave oficial\n• Exporte o AAB\n\nAtenção máxima com a sua chave de assinatura: ela é a identidade do seu jogo. Faça backup dela em lugar seguro e nunca perca a senha. Sem a chave, você não consegue mais atualizar o jogo publicado.\n\nSe o arquivo sair com \"unsigned\" no nome, a assinatura não foi aplicada — pare e corrija antes de enviar.",
           "titulo": "3. Gerando o arquivo de publicação (AAB)"
         },
         {
+          "slides": [
+            {
+              "texto": "No Play Console, toque em Criar app, escolha o nome do jogo, o idioma padrão, o tipo (Jogo) e se ele é gratuito ou pago.\n\nConfira o nome com calma: ele tem limite de 30 caracteres na loja. Depois de criado, você cai no painel do seu jogo, onde fica tudo.",
+              "titulo": "Passo 1 — Crie o app no Console"
+            },
+            {
+              "texto": "A descrição curta é uma frase só, que aparece logo abaixo do nome do jogo. Ela precisa dizer o que o jogo é e por que vale baixar.\n\nExemplo de ideia: \"Faça entregas pela cidade, respeite o trânsito e suba no ranking!\" Evite frase vaga tipo \"jogo muito legal\": não convence ninguém.",
+              "titulo": "Passo 2 — Descrição curta que vende"
+            },
+            {
+              "texto": "Na descrição completa, conte em parágrafos curtos: como o jogo funciona, o que ele tem de diferente, os modos de jogo e o que o jogador conquista jogando.\n\nEscreva como se estivesse contando para um amigo. Erro comum: copiar texto de outro jogo ou prometer o que o seu jogo ainda não tem.",
+              "titulo": "Passo 3 — Descrição completa"
+            },
+            {
+              "texto": "Envie o ícone, a imagem de destaque (a faixa larga do topo da página) e as capturas de tela que você tirou no Módulo 1.\n\nConfira cada imagem no tamanho que o Console mostra: nítida, sem corte estranho e mostrando o jogo de verdade. Imagem que promete o que o jogo não tem pode fazer a Google recusar a ficha.",
+              "titulo": "Passo 4 — Ícone, destaque e capturas"
+            },
+            {
+              "texto": "Escolha a categoria Jogos e a subcategoria que combina com o seu jogo. Cadastre um e-mail de contato público: é para ele que jogadores e a Google escrevem.\n\nUse um e-mail que você lê de verdade. Salve tudo e confira se o Console marcou a ficha como completa, sem pendências.",
+              "titulo": "Passo 5 — Categoria e contato"
+            }
+          ],
           "texto": "A ficha é a página do seu jogo na Play Store. É ela que convence o jogador a baixar.\n\nVocê vai preencher:\n• Nome do jogo (até 30 caracteres)\n• Descrição curta: uma frase que vende o jogo\n• Descrição completa: conte como o jogo funciona, o que ele tem de diferente e por que vale baixar\n• Ícone, imagem de destaque e capturas de tela do jogo de verdade\n• Categoria (Jogos) e e-mail de contato público\n\nUse capturas reais do jogo, bonitas e legíveis. Nada de imagem que promete o que o jogo não tem: além de decepcionar o jogador, a Google pode recusar.",
           "titulo": "4. A ficha do jogo na loja"
         },
         {
+          "slides": [
+            {
+              "texto": "Todo jogo precisa de uma página pública de política de privacidade: um texto simples dizendo quais dados o jogo coleta, para quê, e um e-mail de contato.\n\nPublique essa página na web, copie o link e cole no campo que o Console pede. Confira se o link abre sem precisar de login.",
+              "titulo": "Passo 1 — Política de privacidade"
+            },
+            {
+              "texto": "Na seção Segurança dos dados, declare o que o jogo coleta: por exemplo e-mail do login, progresso salvo na nuvem e dados de anúncios.\n\nResponda com a verdade, item por item. Erro comum: declarar que não coleta nada tendo login e anúncios — a Google confere e pode recusar.",
+              "titulo": "Passo 2 — Segurança dos dados"
+            },
+            {
+              "texto": "Se o jogo mostra anúncios, marque que contém anúncios. Depois responda o questionário de público-alvo e classificação do conteúdo com sinceridade: violência, compras, interação entre jogadores.\n\nÉ dessas respostas que sai a classificação de idade do seu jogo na loja.",
+              "titulo": "Passo 3 — Anúncios e público-alvo"
+            },
+            {
+              "texto": "Se o jogo exige login, a equipe da Google precisa conseguir entrar para revisar. Na seção de acesso ao app, deixe um e-mail e senha de uma conta de teste funcionando.\n\nTeste essa conta você mesmo antes de enviar. Sem acesso, a análise trava e o jogo volta sem aprovação.",
+              "titulo": "Passo 4 — Conta de teste para a análise"
+            },
+            {
+              "texto": "Se o jogador pode criar conta no seu jogo, ele também precisa poder excluir a conta: dentro do próprio jogo e por uma página na web.\n\nConfira se os dois caminhos funcionam e declare o link da página de exclusão no Console. Essa é uma exigência atual da Google e reprova quem não cumpre.",
+              "titulo": "Passo 5 — Excluir conta é exigência"
+            }
+          ],
           "texto": "Antes de enviar, o Play Console pede algumas declarações. Responda com a verdade, porque a Google confere:\n• Política de privacidade: uma página pública explicando quais dados o jogo coleta\n• Segurança dos dados: quais dados são coletados e para quê (login, progresso, anúncios)\n• Se o jogo tem anúncios, declare que contém anúncios\n• Público-alvo e classificação do conteúdo: responda o questionário com sinceridade\n• Se o jogo exige login, deixe uma conta de teste para a equipe de análise conseguir entrar\n\nSe o seu jogo permite criar conta, ele também precisa permitir excluir a conta dentro do jogo e por uma página na web. Isso é exigência da Google.",
           "titulo": "5. As declarações obrigatórias"
         },
         {
+          "slides": [
+            {
+              "texto": "No painel do jogo, vá em Produção e crie uma nova versão. Envie o arquivo AAB assinado que você gerou no Módulo 3.\n\nConfira se o Console aceitou o arquivo e mostrou a versão certa. Se ele reclamar do versionCode, volte ao projeto, aumente o número e gere o AAB de novo.",
+              "titulo": "Passo 1 — Crie a versão de produção"
+            },
+            {
+              "texto": "Escreva as notas da versão: um texto curto dizendo o que tem nesta versão. Na primeira publicação, pode ser simples: \"Primeira versão do jogo. Boa diversão!\"\n\nNas atualizações, conte o que mudou: o jogador gosta de saber e isso mostra que o jogo é cuidado.",
+              "titulo": "Passo 2 — Notas da versão"
+            },
+            {
+              "texto": "Antes de enviar para análise, passe pela lista de pendências do Console: ficha completa, declarações feitas, política de privacidade, conta de teste.\n\nSó envie quando não restar item obrigatório pendente. Enviar incompleto só atrasa a publicação.",
+              "titulo": "Passo 3 — Revise tudo antes de enviar"
+            },
+            {
+              "texto": "Depois do envio, a Google revisa o jogo antes de ele aparecer na loja. Pode levar de algumas horas a alguns dias, principalmente na primeira publicação.\n\nAcompanhe o status no Console e o e-mail da conta. Não envie de novo por ansiedade: cada envio reinicia a fila.",
+              "titulo": "Passo 4 — Aguarde a análise da Google"
+            },
+            {
+              "texto": "Se aprovado: o jogo entra na loja e qualquer pessoa pode baixar. Compartilhe o link e comemore!\n\nSe pedirem ajuste ou recusarem: leia o e-mail com calma, ele aponta o motivo. Corrija exatamente aquilo, gere nova versão se precisar e envie de novo. Depois de publicado, responda as avaliações com educação: jogo bem cuidado sobe na loja.",
+              "titulo": "Passo 5 — Aprovado, ajuste ou recusado"
+            }
+          ],
           "texto": "Com a ficha pronta e as declarações feitas, você envia o AAB para análise. A Google revisa o jogo antes de ele aparecer na loja.\n\nO que pode acontecer:\n• Aprovado: o jogo entra na loja e qualquer pessoa pode baixar\n• Pedido de ajuste: a Google aponta o que corrigir — leia com calma, corrija e envie de novo\n• Recusado: acontece quando alguma regra foi quebrada; o e-mail deles explica o motivo\n\nDepois de publicado, acompanhe as avaliações dos jogadores e responda com educação. Jogo bem cuidado sobe na loja; jogo abandonado some.\n\nParabéns: você publicou seu jogo. Agora é hora de monetizar — esse é o próximo curso, também gratuito.",
           "titulo": "6. Enviando para análise"
         }
@@ -114,26 +246,158 @@
       "aulas": [],
       "modulos": [
         {
+          "slides": [
+            {
+              "texto": "Num jogo gratuito, quem paga é o anunciante: empresas pagam para mostrar propaganda dentro do seu jogo, e você recebe uma parte desse valor.\n\nO jogador não paga nada para jogar. Quanto mais gente jogando e vendo anúncios, maior o ganho.",
+              "titulo": "Passo 1 — De onde vem o dinheiro"
+            },
+            {
+              "texto": "O Google AdMob é a plataforma que coloca os anúncios no seu jogo e cuida de tudo: escolher o anúncio, contar as exibições e pagar você.\n\nVocê não negocia com anunciante nenhum. Seu trabalho é colocar os anúncios nos lugares certos do jogo.",
+              "titulo": "Passo 2 — Quem organiza é o AdMob"
+            },
+            {
+              "texto": "Neste curso você vai usar dois formatos:\n• Premiado: o jogador escolhe assistir e ganha recompensa\n• Intersticial: tela cheia em momento de pausa\n\nCada um tem seu momento certo. Nos próximos módulos você aprende a usar os dois sem espantar o jogador.",
+              "titulo": "Passo 3 — Os dois formatos principais"
+            },
+            {
+              "texto": "Anúncio bom é o que não espanta o jogador. Se o jogo vira só propaganda, o jogador desinstala — e sem jogador, não tem ganho nenhum.\n\nPense sempre: eu continuaria jogando com esse anúncio aqui? Se a resposta for não, ajuste o lugar ou a frequência.",
+              "titulo": "Passo 4 — A regra de ouro"
+            },
+            {
+              "texto": "Para monetizar, você precisa de: o jogo publicado ou em vias de publicar, uma conta no AdMob e os blocos de anúncio criados.\n\nNo próximo módulo, você cria a conta e cadastra o jogo passo a passo.",
+              "titulo": "Passo 5 — O que você precisa"
+            }
+          ],
           "texto": "Jogo gratuito ganha dinheiro principalmente com anúncios: empresas pagam para mostrar propaganda dentro do seu jogo, e você recebe uma parte desse valor.\n\nQuem organiza isso é o Google AdMob, a plataforma de anúncios da Google para aplicativos.\n\nA regra de ouro: anúncio bom é o que não espanta o jogador. Se o jogo vira só propaganda, o jogador desinstala — e sem jogador, não tem ganho nenhum.",
           "titulo": "1. Como um jogo gratuito ganha dinheiro"
         },
         {
+          "slides": [
+            {
+              "texto": "Entre em admob.google.com com a mesma conta Google do Play Console e crie sua conta no AdMob.\n\nUse a mesma conta dos dois lados: isso facilita ligar o jogo da loja aos anúncios depois. Confira se entrou com a conta certa antes de cadastrar qualquer coisa.",
+              "titulo": "Passo 1 — Crie a conta no AdMob"
+            },
+            {
+              "texto": "No AdMob, vá em Apps e adicione o seu jogo. Se ele ainda não está na loja, cadastre como aplicativo não publicado, escolhendo Android.\n\nDepois que o jogo for publicado, você volta aqui e liga o cadastro à ficha da Play Store.",
+              "titulo": "Passo 2 — Cadastre o seu jogo"
+            },
+            {
+              "texto": "Dentro do jogo cadastrado, crie um bloco de anúncio de cada formato que vai usar: um Premiado e um Intersticial.\n\nDê nomes claros para cada bloco, tipo o nome do jogo + formato. Isso ajuda muito quando você tiver mais de um jogo.",
+              "titulo": "Passo 3 — Crie os blocos de anúncio"
+            },
+            {
+              "texto": "Cada jogo e cada bloco tem um código de identificação, o ID. Esses IDs vão dentro do código do seu jogo: é assim que o AdMob sabe que o anúncio é seu e credita o ganho na sua conta.\n\nCopie cada ID exatamente como aparece, sem trocar letra nem número. ID errado é anúncio que não aparece ou ganho que não entra.",
+              "titulo": "Passo 4 — Guarde os IDs com cuidado"
+            },
+            {
+              "texto": "Cadastre os dados de pagamento para poder receber: informações fiscais e conta bancária, nas telas que o AdMob pede.\n\nConfira nome e dados bancários com calma. Erro aqui atrasa o primeiro pagamento, mesmo com o jogo já rendendo.",
+              "titulo": "Passo 5 — Dados de pagamento"
+            }
+          ],
           "texto": "O primeiro passo é criar sua conta no AdMob com a mesma conta Google do Play Console.\n\nDentro do AdMob, você:\n• Cadastra o seu jogo como aplicativo\n• Cria os blocos de anúncio que vai usar\n• Cadastra os dados de pagamento para receber\n\nCada jogo e cada bloco tem um código de identificação (ID). Esses IDs vão dentro do código do jogo — é assim que o AdMob sabe que aquele anúncio é seu e credita o ganho na sua conta.",
           "titulo": "2. Criando a conta no AdMob"
         },
         {
+          "slides": [
+            {
+              "texto": "No anúncio premiado, nada aparece sozinho: o jogador toca num botão, assiste ao anúncio até o fim e ganha uma recompensa dentro do jogo.\n\nComo é ele que pede, assiste de boa vontade. Por isso esse formato é o mais bem aceito e costuma pagar melhor.",
+              "titulo": "Passo 1 — O jogador pede o anúncio"
+            },
+            {
+              "texto": "A recompensa precisa valer a pena, mas sem quebrar o jogo. Exemplos que funcionam:\n• Tempo extra de jogo\n• Moedas ou itens\n• Continuar de onde parou\n\nConfira: a recompensa ajuda de verdade? Se for fraca, ninguém assiste; se for forte demais, o jogo perde a graça.",
+              "titulo": "Passo 2 — Escolha uma recompensa boa"
+            },
+            {
+              "texto": "Coloque um botão bem visível dizendo o que o jogador ganha, por exemplo: \"Assistir anúncio: +15 min de turno hoje\".\n\nO jogador precisa entender antes de tocar que vai ver um anúncio e qual é a recompensa. Surpresa aqui gera avaliação ruim na loja.",
+              "titulo": "Passo 3 — Botão claro e visível"
+            },
+            {
+              "texto": "A recompensa só é entregue se o jogador assistir ao anúncio até o fim. Se ele fechar antes, não ganha — e o jogo avisa isso com educação.\n\nConfira no teste: assistir até o fim entrega a recompensa uma única vez, sem duplicar.",
+              "titulo": "Passo 4 — Recompensa só no final"
+            },
+            {
+              "texto": "Limite a recompensa, por exemplo uma vez por dia. Assim ela continua valiosa e o jogador volta amanhã para pegar de novo.\n\nErro comum: recompensa infinita. O jogador só assiste anúncio, não joga, e o equilíbrio do jogo acaba.",
+              "titulo": "Passo 5 — Limite para continuar valioso"
+            }
+          ],
           "texto": "O anúncio premiado é o formato mais bem aceito: o jogador escolhe assistir e ganha uma recompensa dentro do jogo.\n\nExemplos de recompensa que funcionam:\n• Tempo extra de jogo\n• Moedas ou itens\n• Continuar de onde parou\n\nComo é o jogador que pede, ele assiste de boa vontade — e esse formato costuma pagar melhor que os outros. Limite a recompensa (por exemplo, uma vez por dia) para ela continuar valiosa.",
           "titulo": "3. Anúncio premiado: o jogador pede"
         },
         {
+          "slides": [
+            {
+              "texto": "O intersticial é o anúncio de tela cheia que aparece em momento de pausa do jogo, por exemplo ao voltar para a tela inicial depois de uma partida.\n\nEle cobre a tela por alguns segundos e o jogador fecha para continuar. É o formato que mais exige cuidado com o momento.",
+              "titulo": "Passo 1 — O que é o intersticial"
+            },
+            {
+              "texto": "Regra número um: nunca mostre intersticial durante a partida, no meio de uma fase ou quando o jogador está concentrado.\n\nO momento certo é a pausa natural: fim de partida, volta ao menu, troca de tela. Anúncio no meio da ação é o que mais gera desinstalação.",
+              "titulo": "Passo 2 — Nunca no meio da ação"
+            },
+            {
+              "texto": "Não mostre a cada tela nem a cada partida. Use um espaçamento: por exemplo, só depois de alguns minutos de jogo e de algumas partidas completas.\n\nConfira jogando você mesmo: se você ficou irritado com a frequência, o jogador também vai ficar. Diminua.",
+              "titulo": "Passo 3 — Espace as exibições"
+            },
+            {
+              "texto": "O anúncio precisa estar carregado antes do momento de mostrar. Peça o carregamento com antecedência, durante a partida, e só exiba na pausa se ele já estiver pronto.\n\nSe não carregou, simplesmente não mostre nada e deixe o jogador seguir. Nunca trave o jogo esperando anúncio.",
+              "titulo": "Passo 4 — Carregue antes de mostrar"
+            },
+            {
+              "texto": "Pense no intersticial como o intervalo de um programa: curto, raro e em momento de pausa, o jogador aceita.\n\nIntervalo toda hora, ele troca de canal — no seu caso, desinstala o jogo. Moderação aqui protege seu ganho no longo prazo.",
+              "titulo": "Passo 5 — O intervalo do jogo"
+            }
+          ],
           "texto": "O intersticial é o anúncio de tela cheia que aparece em momentos de pausa, como ao voltar para a tela inicial do jogo.\n\nAs regras para não espantar o jogador:\n• Nunca no meio da ação ou da partida\n• Nunca a cada tela ou a cada fase\n• Espaçado: só depois de um tempo de jogo e de algumas partidas\n\nPense assim: o anúncio é o intervalo do jogo, não o jogo. Intervalo curto e raro, o jogador aceita. Intervalo toda hora, ele sai.",
           "titulo": "4. Anúncio intersticial: com moderação"
         },
         {
+          "slides": [
+            {
+              "texto": "Nunca clique nos anúncios reais do seu próprio jogo. Nem para testar, nem por curiosidade.\n\nA Google detecta clique do próprio desenvolvedor e pode punir ou até fechar sua conta do AdMob, com todo o saldo dentro.",
+              "titulo": "Passo 1 — A regra que protege sua conta"
+            },
+            {
+              "texto": "Para testar, use os anúncios de teste oficiais da Google. Eles aparecem escritos como teste na tela e podem ser assistidos e clicados à vontade.\n\nConfira sempre: se não está escrito teste no anúncio, não toque nele.",
+              "titulo": "Passo 2 — Use anúncio de teste"
+            },
+            {
+              "texto": "Configure o jogo assim: anúncio de teste enquanto você desenvolve e testa no seu celular, e anúncio real só na versão instalada pela Play Store.\n\nErro comum: liberar anúncio real pela versão de teste do ambiente de desenvolvimento e acabar vendo propaganda de verdade no próprio aparelho.",
+              "titulo": "Passo 3 — Configure pelo lugar de instalação"
+            },
+            {
+              "texto": "Com anúncio de teste, confira o fluxo inteiro: o premiado entrega a recompensa no final? O intersticial aparece só na pausa e espaçado? Fechar o anúncio volta para o jogo sem travar?\n\nAnote qualquer comportamento estranho e corrija antes de publicar.",
+              "titulo": "Passo 4 — Teste o fluxo completo"
+            },
+            {
+              "texto": "Com o jogo na loja, os jogadores veem anúncios reais e o ganho começa a entrar. Você continua testando só com anúncio de teste no seu aparelho.\n\nSe um dia instalar o jogo da loja no seu celular, lembre: aqueles anúncios são reais. Olhar pode, clicar nunca.",
+              "titulo": "Passo 5 — Depois de publicar"
+            }
+          ],
           "texto": "Este é o cuidado mais importante de todos: nunca clique nos anúncios reais do seu próprio jogo.\n\nA Google detecta clique do próprio desenvolvedor e pode punir ou até fechar sua conta do AdMob. Para testar, use os anúncios de teste oficiais da Google, que aparecem escritos como teste na tela.\n\nConfigure o jogo para mostrar anúncio de teste enquanto você desenvolve e testa no seu celular, e anúncio real só na versão instalada pela Play Store. Assim você testa à vontade, sem risco nenhum.",
           "titulo": "5. Testando sem punir a sua conta"
         },
         {
+          "slides": [
+            {
+              "texto": "No painel do AdMob você vê quantos anúncios foram mostrados, quantos cliques aconteceram e quanto rendeu, por dia e por jogo.\n\nConfira com calma nos primeiros dias: número pequeno no começo é normal, principalmente com poucos jogadores.",
+              "titulo": "Passo 1 — Acompanhe no painel do AdMob"
+            },
+            {
+              "texto": "O ganho cresce com três coisas: mais jogadores ativos, mais tempo de jogo por jogador e anúncios bem colocados.\n\nNão é colocando mais anúncio por minuto que rende mais: é tendo mais gente jogando por mais tempo.",
+              "titulo": "Passo 2 — Entenda o que faz render mais"
+            },
+            {
+              "texto": "Divulgue onde seu público está: vídeos curtos de gameplay, status e catálogo do WhatsApp Business, redes sociais e o próprio curso, se você tiver um.\n\nCada jogador novo que fica é anúncio mostrado todo dia. Divulgação constante vale mais que uma campanha única.",
+              "titulo": "Passo 3 — Divulgue o jogo"
+            },
+            {
+              "texto": "Atualize o jogo de tempos em tempos: corrija problemas, responda avaliações na loja e traga novidades de vez em quando.\n\nJogador que volta todo dia é o que sustenta o ganho. Jogo abandonado perde jogador e perde renda junto.",
+              "titulo": "Passo 4 — Atualize e cuide do jogo"
+            },
+            {
+              "texto": "No começo o ganho é pequeno, e isso é normal para todo mundo. O segredo é constância: jogo bom, jogador voltando e anúncio bem colocado.\n\nÉ assim que um jogo gratuito vira renda — e cada jogo novo que você publicar soma no mesmo painel.",
+              "titulo": "Passo 5 — Constância vira renda"
+            }
+          ],
           "texto": "Com o jogo publicado e os anúncios ligados, você acompanha tudo no painel do AdMob: quantos anúncios foram mostrados, quantos cliques e quanto rendeu.\n\nPara melhorar o resultado:\n• Mais jogadores ativos = mais anúncios mostrados = mais ganho\n• Divulgue o jogo: redes sociais, status, vídeos curtos de gameplay\n• Atualize o jogo de tempos em tempos para o jogador voltar\n\nNo começo o ganho é pequeno, e isso é normal. O segredo é constância: jogo bom, jogador voltando e anúncio bem colocado. É assim que um jogo gratuito vira renda.",
           "titulo": "6. Acompanhando os ganhos"
         }
