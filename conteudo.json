@@ -80,8 +80,15 @@
     },
     {
       "aulas": [],
-      "selo": "🪙 Curso 4",
-      "titulo": "Monetizar seu Jogo"
+      "previa": "Neste curso você aprende, passo a passo, como publicar o seu jogo na Play Store do jeito certo, sem cair nas armadilhas que derrubam aplicativo.\n\nO que você vai aprender:\n• Preparar o jogo para a loja: nome, ícone e versão\n• Gerar o arquivo de publicação (AAB) assinado\n• Criar a ficha do jogo: descrição, imagens e categoria\n• Preencher as declarações: privacidade, segurança dos dados e público-alvo\n• Enviar para análise e o que fazer se a Google pedir ajuste\n\nCurso teórico, com o passo a passo escrito. Em breve!",
+      "selo": "🏪 Curso 4",
+      "titulo": "Como publicar na Play Store"
+    },
+    {
+      "aulas": [],
+      "previa": "Neste curso você aprende, passo a passo, como ganhar dinheiro com o seu jogo usando anúncios, sem espantar o jogador.\n\nO que você vai aprender:\n• Criar a conta no AdMob e cadastrar o seu jogo\n• Anúncio premiado: o jogador assiste porque quer a recompensa\n• Anúncio intersticial sem atrapalhar a jogabilidade\n• Testar anúncios com segurança, sem punir a sua conta\n• Acompanhar os ganhos e melhorar o resultado\n\nCurso teórico, com o passo a passo escrito. Em breve!",
+      "selo": "🪙 Curso 5",
+      "titulo": "Aprenda a monetizar seu jogo"
     }
   ],
   "sprites": [
