@@ -68,13 +68,15 @@
     },
     {
       "aulas": [],
-      "selo": "🚀 Curso 2",
-      "titulo": "Criando um jogo de Nave"
+      "previa": "Neste curso você aprende, passo a passo, como foi criado o Motoboy Entregador Online, o jogo de entregas com ranking e multiplayer.\n\nO que você vai aprender:\n• Criar a cidade vista de cima, com ruas, faróis e trânsito\n• Pilotar a moto com joystick, coletar e entregar pedidos\n• Regras do jogo: turno diário, estrelas e avaliação\n• Login, ranking online e outros jogadores no mapa\n• Publicar na Play Store e monetizar com anúncios\n\nCurso teórico, com o passo a passo escrito de como o jogo foi feito. Em breve!",
+      "selo": "🏍️ Curso 2",
+      "titulo": "Criando um clone do Motoboy Entregador"
     },
     {
       "aulas": [],
-      "selo": "🏪 Curso 3",
-      "titulo": "Publicando na Play Store"
+      "previa": "Neste curso você aprende, passo a passo, como foi criado o Patrulha Policial, o jogo de patrulha com vilarejos, alarmes e missões.\n\nO que você vai aprender:\n• Criar os vilarejos e o mapa visto de cima\n• Dirigir a viatura e a moto, e combater a pé\n• Alarmes de ataque, missões de patrulha e recompensas\n• Loja de melhorias com moedas e nível de XP\n• Elites rivais, bots e ranking de honra\n\nCurso teórico, com o passo a passo escrito de como o jogo foi feito. Em breve!",
+      "selo": "🚔 Curso 3",
+      "titulo": "Criando um jogo estilo Patrulha Policial"
     },
     {
       "aulas": [],
