@@ -74,7 +74,7 @@
     },
     {
       "aulas": [],
-      "previa": "Neste curso você aprende, passo a passo, como foi criado o Patrulha Policial, o jogo de patrulha com vilarejos, alarmes e missões.\n\nO que você vai aprender:\n• Criar os vilarejos e o mapa visto de cima\n• Dirigir a viatura e a moto, e combater a pé\n• Alarmes de ataque, missões de patrulha e recompensas\n• Loja de melhorias com moedas e nível de XP\n• Elites rivais, bots e ranking de honra\n\nCurso teórico, com o passo a passo escrito de como o jogo foi feito. Em breve!",
+      "previa": "Neste curso você aprende, passo a passo, a criar um jogo de patrulha policial com visão por cima, do zero até a publicação.\n\n🎮 Na demo jogável aqui do app você testa 1 mapa. Mas segura essa: o jogo real que você vai aprender a criar tem 4 MAPAS completos e diferentes — Cidade Shooter, Vila da Ilha, Fortaleza Medieval e Cidade Zumbi — cada um com seu visual, seus moradores e seus inimigos próprios. O alarme toca, você corre de viatura ou de moto até o vilarejo atacado e defende na bala.\n\nO que você vai aprender:\n• Criar os 4 vilarejos temáticos com mapa e minimapa\n• Dirigir viatura e moto policial e combater a pé\n• Alarmes de ataque, missões de patrulha e recompensas\n• Loja de melhorias com moedas e nível de XP\n• Multiplayer online: Elite Alfa contra Elite Delta, bots e ranking de honra\n\nCurso teórico, com o passo a passo escrito. Em breve!",
       "selo": "🚔 Curso 3",
       "titulo": "Criando um jogo estilo Patrulha Policial"
     },
